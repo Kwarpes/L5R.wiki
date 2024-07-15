@@ -1,11 +1,11 @@
 Welcome to the Kwarpes' L5R wiki!
 
-[Background/Lore]
+[[Background/Lore]]
 
-[Major Clans]
+[[Major Clans]]
 
-[Clan Champions and Daimyos]
+[[Clan Champions and Daimyos]]
 
-[Current Events / Plotlines]
+[[Current Events / Plotlines]]
 
 
