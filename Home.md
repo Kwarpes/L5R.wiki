@@ -8,4 +8,4 @@ Welcome to the Kwarpes' L5R wiki!
 
 [[Current Events / Plotlines]]
 
-
+[[Spirit Realms]]
