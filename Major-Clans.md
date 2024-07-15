@@ -17,3 +17,5 @@
 [[Imperial Families]]
 
 [[Minor Clans]]
+
+[Back to the Home page](https://github.com/Kwarpes/L5R/wiki)
