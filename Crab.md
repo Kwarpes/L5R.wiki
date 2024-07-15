@@ -1,4 +1,4 @@
-[[Hida Family]] - Main and Direct Line
+[[Hida Family]] - Main family and direct line
 
 [[Hiruda Family]]
 
