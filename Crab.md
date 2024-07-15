@@ -10,4 +10,4 @@
 
 [[Yasuki Family]]
 
-[Back to the Major Clans page](https://github.com/Kwarpes/L5R/wiki/Major-Clans)
+[Back to the Clans page](https://github.com/Kwarpes/L5R/wiki/Clans)
