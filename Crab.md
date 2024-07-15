@@ -1,4 +1,4 @@
-[[Hida Family]] - Direct desendants
+[[Hida Family]] - Direct descendants
 
 [[Hiruda Family]]
 
