@@ -2,7 +2,7 @@
 
 [[Daidoji Family]]
 
-[[Doji Family]] - Direct Line
+[[Doji Family]] - Main family and direct line
 
 [[Kakita Family]]
 
