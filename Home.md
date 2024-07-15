@@ -2,7 +2,7 @@ Welcome to the Kwarpes' L5R wiki!
 
 [[Background / Lore]]
 
-[[Major Clans]]
+[[Clans]]
 
 [[Clan Champions and Daimyos]]
 
