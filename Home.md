@@ -6,7 +6,7 @@ Welcome to the Kwarpes' L5R wiki!
 
 [Clans](https://github.com/Kwarpes/L5R/wiki/Clans)
 
-[[Champions and Daimyos]]
+[Champions](https://github.com/Kwarpes/L5R/wiki/Champions)
 
 [[Current Events / Plotlines]]
 
