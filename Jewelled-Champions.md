@@ -6,4 +6,4 @@
 
 [[Tamori Kuniyoshi]] - Turquoise Champion
 
-[Back to the Home page](https://github.com/Kwarpes/L5R/wiki/Home)
+[Back to the Champion page](https://github.com/Kwarpes/L5R/wiki/Champion)
