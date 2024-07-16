@@ -1,4 +1,4 @@
-[[Hantei Family]] - Direct line
+[Hantei Family](https://github.com/Kwarpes/L5R/wiki/Hantei-Family) - Direct line
 
 [[Maiya Family]]
 
