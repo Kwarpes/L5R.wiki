@@ -6,6 +6,6 @@
 
 [Otomo Tomoyuki](https://github.com/Kwarpes/L5R/wiki/Otomo-Tomoyuki) - Imperial Chancellor
 
-[Seppun Kensaku](https://github.com/Kwarpes/L5R/wiki/Seppun-Kensaku)- Head of the Imperial Guard
+[Seppun Kensaku](https://github.com/Kwarpes/L5R/wiki/Seppun-Kensaku) - Head of the Imperial Guard
 
 [Back to the Important Roles page](https://github.com/Kwarpes/L5R/wiki/Important-Roles)
