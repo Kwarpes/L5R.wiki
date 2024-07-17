@@ -1,17 +1,17 @@
-- Crab Champion
+[[Hida Terao]] - Crab Champion
 
-- Crane Champion
+[[Doji Maya]] - Crane Champion
 
-- Dragon Champion
+[[Togashi Gyokusho]] - Dragon Champion
 
-- Lion Champion
+[[Akodo Yorisa]] - Lion Champion
 
-- Mantis Champion
+[[Yoritomo Emiko]] - Mantis Champion
 
-- Phoenix Champion
+[[Shiba Masafumi]] - Phoenix Champion
 
-- Scorpion Champion
+[[Bayuchi Goro]] - Scorpion Champion
 
-- Unicorn Champion
+[[Shinjo Osir-Hapi]] - Unicorn Champion
 
 [Back to the Champions page](https://github.com/Kwarpes/L5R/wiki/Champions)
