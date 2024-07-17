@@ -1,4 +1,4 @@
-
+The Emerald Champion
 
 [Back to the Akodo Family page](https://github.com/Kwarpes/L5R/wiki/Akodo-Family)
 
