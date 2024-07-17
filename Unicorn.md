@@ -1,6 +1,6 @@
 [[Horiuchi Family]]
 
-[[Ide Family]]
+[Ide Family](https://github.com/Kwarpes/L5R/wiki/Ide-Family)
 
 [[Iuchi Family]]
 
