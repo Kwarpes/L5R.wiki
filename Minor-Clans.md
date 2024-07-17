@@ -4,13 +4,13 @@
 
 [[Boar Clan]] - Heichi Family
 
-[[Dragonfly Clan]]
+[[Dragonfly Clan]] - Tonbo Family
 
 [[Falcon Clan]]
 
 [[Fox Clan]]
 
-[[Hare Clan]]
+[[Hare Clan]] - Usagi Family and Ujina Family
 
 [[Monkey Clan]] - Toku Family and Fuzake Family
 
