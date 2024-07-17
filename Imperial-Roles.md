@@ -4,7 +4,7 @@
 
 (empty) - Shogun
 
-- Imperial Chancellor
+[Otomo Tomoyuki](https://github.com/Kwarpes/L5R/wiki/Otomo-Tomoyuki) - Imperial Chancellor
 
 - Head of the Imperial Guard
 
