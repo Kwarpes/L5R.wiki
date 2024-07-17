@@ -1,6 +1,6 @@
 [[Hida Terao]] - Crab Champion
 
-[[Doji Maya]] - Crane Champion
+[[Doji Yoshiko]] - Crane Champion
 
 [[Togashi Gyokusho]] - Dragon Champion
 
