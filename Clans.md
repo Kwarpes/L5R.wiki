@@ -12,7 +12,7 @@
 
 [[Scorpion]]
 
-[[Unicorn]]
+[Unicorn](https://github.com/Kwarpes/L5R/wiki/Unicorn)
 
 [[Imperial Families]]
 
