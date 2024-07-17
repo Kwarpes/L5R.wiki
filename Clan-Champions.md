@@ -2,9 +2,9 @@
 
 [[Doji Yoshiko]] - Crane Champion
 
-[[Togashi Gyokusho]] - Dragon Champion
+[Togashi Gyokusho](https://github.com/Kwarpes/L5R/wiki/Togashi-Gyokusho) - Dragon Champion
 
-[[Akodo Yorisa]] - Lion Champion
+[Akodo Yoshia](https://github.com/Kwarpes/L5R/wiki/Akodo-Yorisa) - Lion Champion
 
 [[Yoritomo Emiko]] - Mantis Champion
 
