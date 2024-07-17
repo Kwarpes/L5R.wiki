@@ -4,6 +4,6 @@
 
 [[Ide Beni]] - Amethyst Champion
 
-[[Tamori Kuniyoshi]] - Turquoise Champion
+[[Togashi Kuniyoshi]] - Turquoise Champion
 
 [Back to the Champions page](https://github.com/Kwarpes/L5R/wiki/Champions)
