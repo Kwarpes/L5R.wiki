@@ -4,6 +4,6 @@
 
 [Clan Champions](https://github.com/Kwarpes/L5R/wiki/Clan-Champions)
 
-[[Elemental Masters]]
+[Elemental Masters](https://github.com/Kwarpes/L5R/wiki/Elemental-Masters)
 
 [Back to the Home page](https://github.com/Kwarpes/L5R/wiki)
