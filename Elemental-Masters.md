@@ -1,12 +1,12 @@
-[[Isawa Imeki]] - Master of Air
+[Isawa Imeki](https://github.com/Kwarpes/L5R/wiki/Isawa-Imeki) - Master of Air
 
-[[Isawa Tomiji]] - Master of Earth
+[Isawa Tomiji](https://github.com/Kwarpes/L5R/wiki/Isawa-Tomiji) - Master of Earth
 
-[[Agasha Haru]] - Master of Fire
+[Agasha Haru](https://github.com/Kwarpes/L5R/wiki/Agasha-Haru) - Master of Fire
 
-[[Isawa Matabei]] - Master of Water
+[Isawa Matabei](https://github.com/Kwarpes/L5R/wiki/Isawa-Matabei) - Master of Water
 
-[[Isawa Kado]] - Master of Void
+[Isawa Kado](https://github.com/Kwarpes/L5R/wiki/Isawa-Kado) - Master of Void
 
 [Back to the Important Roles page](https://github.com/Kwarpes/L5R/wiki/Important-Roles)
 
