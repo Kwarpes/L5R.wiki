@@ -1,6 +1,6 @@
-[[Hida Terao]] - Crab Champion
+[Hida Terao](https://github.com/Kwarpes/L5R/wiki/Hida-Terao) - Crab Champion
 
-[[Doji Yoshiko]] - Crane Champion
+[Doji Yoshiko](https://github.com/Kwarpes/L5R/wiki/Doji-Yoshiko) - Crane Champion
 
 [Togashi Gyokusho](https://github.com/Kwarpes/L5R/wiki/Togashi-Gyokusho) - Dragon Champion
 
