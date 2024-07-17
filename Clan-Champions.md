@@ -14,4 +14,4 @@
 
 [[Shinjo Osir-Hapi]] - Unicorn Champion
 
-[Back to the Champions page](https://github.com/Kwarpes/L5R/wiki/Champions)
+[Back to the Important Roles page](https://github.com/Kwarpes/L5R/wiki/Important-Roles)
