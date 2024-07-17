@@ -1,10 +1,10 @@
 [[Isawa Fumiko]] - Isawa Daimyo
 
-[Isawa
+[Isawa Imeki](https://github.com/Kwarpes/L5R/wiki/Isawa-Imeki)
 
-[Isawa
+[Isawa Tomiji](https://github.com/Kwarpes/L5R/wiki/Isawa-Tomiji)
 
-[Isawa
+[Isawa Matabei](https://github.com/Kwarpes/L5R/wiki/Isawa-Matabei)
 
 [Isawa Kado](https://github.com/Kwarpes/L5R/wiki/Isawa-Kado) - Master of Void
 
