@@ -4,4 +4,6 @@ Hantei Konashi, while yes she does have the respect of the people as the empress
 
 One of the most controversial of these choices was putting [Yogo Chihori](https://github.com/Kwarpes/L5R/wiki/Yogo-Chihori) as the Jade Champion. But, it is undeniable that Yogo Chihori has been an incredibly effective Jade Champion.
 
+[Back to the Imperial Roles](https://github.com/Kwarpes/L5R/wiki/Imperial-Roles)
+
 [Back to the Hantei Family page](https://github.com/Kwarpes/L5R/wiki/Hantei-Family)
