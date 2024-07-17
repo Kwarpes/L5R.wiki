@@ -1,10 +1,10 @@
-[[Akodo Rei]] - Emerald Champion
+[Akodo Rei](https://github.com/Kwarpes/L5R/wiki/Akodo-Rei) - Emerald Champion
 
-[[Yogo Chihori]] - Jade Champion
+[Yogo Chihori](https://github.com/Kwarpes/L5R/wiki/Yogo-Chihori) - Jade Champion
 
-[[Ide Beni]] - Amethyst Champion
+[Ide Beni](https://github.com/Kwarpes/L5R/wiki/Ide-Beni) - Amethyst Champion
 
-[[Togashi Kuniyoshi]] - Turquoise Champion
+[Togashi Kuniyoshi](https://github.com/Kwarpes/L5R/wiki/Togashi-Kuniyoshi) - Turquoise Champion
 
 [[Matsu Ochiyo]] - Ruby Champion
 
