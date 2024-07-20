@@ -4,7 +4,7 @@ Welcome to the Kwarpes' L5R wiki!
 
 [Important Roles](https://github.com/Kwarpes/L5R/wiki/Important-Roles)
 
-[[Current Events / Plotlines]]
+[Events, Plotlines and Missions](https://github.com/Kwarpes/L5R/wiki/Events,-Plotlines-and-Missions)
 
 [[Background of this universe]]
 
