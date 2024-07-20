@@ -4,7 +4,7 @@ Yogo Chihori's rise to becoming the Jade Champion was controversial at best. Whi
 
 Since her appointment as Jade Champion, Chihori has been ruthless in hunting Maho-Tsukai in the empire, as well as destruction of Maho-related property. Some call it a wave of purification, others call it an obsession. Whatever it is, it is effective, and the Empire is enjoying the lowest recorded number of Maho-involved incidents.
 
-It is said that she is to be married to 
+It is said that she is to be married to [[Mirumoto Ukon]], the Mirumoto Daimyo
 
 [Back to the Yogo Family page](https://github.com/Kwarpes/L5R/wiki/Yogo-Family)
 
