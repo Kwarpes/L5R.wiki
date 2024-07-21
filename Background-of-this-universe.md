@@ -14,7 +14,7 @@
 
 1121 (early) - The Empress announced [Yogo Chihori](https://github.com/Kwarpes/L5R/wiki/Yogo-Chihori) as Jade Champion. Akodo Rei publicly states that he does not agree with the Empress's choice, but will trust in her decision. Akodo Yorisa is about to declare war on the Scorpion over this, but Yogo Chihori requests he talk to her before making a rash decision. Akodo Yorisa revokes his decision and they do not go to war. 
 
-1121 (late) - Chihori's plans to wipe Maho from Rokugan begin, with almost all of the Jade Magistrates called to find, hunt and destroy Maho-Tsukais. 
+1121 (late) - Yogo Chihori's plans to wipe Maho from Rokugan begin, with almost all of the Jade Magistrates called to find, hunt and destroy Maho-Tsukais. Arrangements are put in place to marry Yogo Chihori to [Mirumoto Ukon](https://github.com/Kwarpes/L5R/wiki/Mirumoto-Ukon), but she has been delaying it, which has been upsetting some members of the Dragon Clan.
 
 1122 - Current year.
 
