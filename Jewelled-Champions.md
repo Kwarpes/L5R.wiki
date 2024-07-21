@@ -6,8 +6,8 @@
 
 [Togashi Kuniyoshi](https://github.com/Kwarpes/L5R/wiki/Togashi-Kuniyoshi) - Turquoise Champion
 
-[[Matsu Ochiyo]] - Ruby Champion
+[[Bayuchi Ochiyo]] - Ruby Champion
 
-[[Kuni Zenko]] - (current) Topaz Champion
+[[Utaku Zenko]] - (current) Topaz Champion
 
 [Back to the Important Roles page](https://github.com/Kwarpes/L5R/wiki/Important-Roles)
