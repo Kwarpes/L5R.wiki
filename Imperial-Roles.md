@@ -6,7 +6,7 @@
 
 [Otomo Tomoyuki](https://github.com/Kwarpes/L5R/wiki/Otomo-Tomoyuki) - Imperial Chancellor
 
-... - Imperial Herald
+[Maiya Kunio](https://github.com/Kwarpes/L5R/wiki/Maiya-Kunio) - Imperial Herald
 
 ... - Imperial Treasurer
 
