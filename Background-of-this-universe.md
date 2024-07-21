@@ -32,9 +32,11 @@ The last decade...
 
 [Akodo Rei](https://github.com/Kwarpes/L5R/wiki/Akodo-Rei) is pronounced the new Emerald Champion by the Empress. Choosing to give his Lion Clan Champion title to his son, [Akodo Yorisa](https://github.com/Kwarpes/L5R/wiki/Akodo-Yorisa).
 
+Akodo Yorisa, assuming the Crane were scared to take Toshi Ranbo from the Lion, sent the majority of the Matsu army stationed there to other areas throughout Lion territory. In 2 days, Toshi Ranbo falls into Crane hands again, as he realises that Akodo Rei had been fighting them the entire time. Akodo Yorisa is still fighting to secure it for a significant portion of time, having a similar problem to his grand-father, Akodo Roku.
+
 ### 1120
 
-The previous Ruby Champion, Matsu Leiko, steps down and retires into the service of the Brotherhood of Shinsei. The Ruby tournament's champion was [[Bayuchi Ochiyo]], who took on the role. He seemed particularly interested in training the Jade Magistrate to their highest potential. 
+The previous Ruby Champion, Matsu Leiko, steps down and retires into the service of the Brotherhood of Shinsei. The Ruby tournament's champion was [Bayuchi Ochiyo](https://github.com/Kwarpes/L5R/wiki/Bayuchi-Ochiyo), who took on the role. He seemed particularly interested in training the Jade Magistrate to their highest potential. 
 
 ### 1121
 
