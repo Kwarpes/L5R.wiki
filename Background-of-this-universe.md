@@ -2,7 +2,7 @@
 
 1107 - Towards the start of the year, the Empress has a second child, [Seppun Ietaka](https://github.com/Kwarpes/L5R/wiki/Seppun-Ietaka). Towards the end, Hantei Tsuta begins training as a Duelist among the Crane. She shows exceptional learning ability towards it, and quickly advances in skill.
 
-1115 - [Akodo Rei](https://github.com/Kwarpes/L5R/wiki/Akodo-Rei) becomes Clan Champion of the Lion during the war that the previous Clan Champion, his father, Akodo Roku began with the Crane. Under his leadership, they take Toshi Ranbo, and hold it for the entirety of his rule as Clan Champion.
+1115 - [Akodo Rei](https://github.com/Kwarpes/L5R/wiki/Akodo-Rei) becomes Clan Champion of the Lion during the war that the previous Clan Champion, his father Akodo Roku began with the Crane. Under his leadership, they take Toshi Ranbo, and hold it for the entirety of his rule as Clan Champion.
 
 1116 - Hantei Tsuta completes her Gempukka ceremony at the city of Tsuma, achieving Topaz Champion for the year.
 
