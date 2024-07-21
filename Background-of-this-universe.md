@@ -40,7 +40,7 @@ The previous Ruby Champion, Matsu Leiko, steps down and retires into the service
 
 ### 1121
 
-[Yogo Chihori](https://github.com/Kwarpes/L5R/wiki/Yogo-Chihori) is chosen personally as the new Jade Champion by the Empress, directly. Controversy ignites over this decision. Akodo Rei states that while he doesn't agree with this appointment, he trusts that the Empress has made the right decision for the empire. Akodo Yorisa, angered more-so than his father, gathers 60 000 Lion soldiers just outside of Beiden Pass.
+[Yogo Chihori](https://github.com/Kwarpes/L5R/wiki/Yogo-Chihori) is chosen personally as the new Jade Champion by the Empress, directly. Controversy ignites over this decision. Akodo Rei states that while he doesn't agree with this appointment, he trusts that the Empress has made the right decision for the empire. Akodo Yorisa, angered more-so than his father, gathers 350 000 Lion soldiers just outside of Beiden Pass.
 
 Yogo Chihori invites Akodo Yorisa personally to a discussion. Yogo Chihori ends up going to Lion territory instead. After a week of discussion, Akodo Yorisa ends up not declaring war, and backs down the Lion army. 
 
