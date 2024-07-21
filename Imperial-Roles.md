@@ -2,9 +2,17 @@
 
 [Hantei Tsuta](https://github.com/Kwarpes/L5R/wiki/Hantei-Tsuta) - Heir to the Throne
 
-(empty) - Shogun
+... - Imperial Advisor
 
 [Otomo Tomoyuki](https://github.com/Kwarpes/L5R/wiki/Otomo-Tomoyuki) - Imperial Chancellor
+
+... - Imperial Herald
+
+... - Imperial Treasurer
+
+(empty) - Shogun
+
+... - Voice of the Emperor
 
 [Seppun Kensaku](https://github.com/Kwarpes/L5R/wiki/Seppun-Kensaku) - Head of the Imperial Guard
 
