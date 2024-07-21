@@ -1,13 +1,47 @@
-The last 5 years...
+The last decade...
 
-****1117****
+### 1112
 
-1118
+[[Akodo Roku]], the Lion Clan Champion, declares war on the Crane in a surprise attack. However, the older and not much wiser for it general is not able to keep Toshi Ronbo for a considerable amount of time.
 
-1119
+### 1113
 
-1120
 
-1121
+
+### 1114
+
+
+
+### 1115
+
+[Akodo Rei](https://github.com/Kwarpes/L5R/wiki/Akodo-Rei) succeeds his father, [[Akodo Roku]], and becomes the Lion Clan Champion. Within the month, he takes Toshi Ranbo from the Crane, and kept it held under Lion rule until he became Emerald Champion in 1119.
+
+### 1116
+
+
+
+### 1117
+
+
+
+### 1118
+
+
+
+### 1119
+
+[Akodo Rei](https://github.com/Kwarpes/L5R/wiki/Akodo-Rei) is pronounced the new Emerald Champion by the Empress. Choosing to give his Lion Clan Champion title to his son, [Akodo Yorisa](https://github.com/Kwarpes/L5R/wiki/Akodo-Yorisa).
+
+### 1120
+
+The previous Ruby Champion, Matsu Leiko, steps down and retires into the service of the Brotherhood of Shinsei. The Ruby tournament's champion was [[Bayuchi Ochiyo]], who took on the role. He seemed particularly interested in training the Jade Magistrate to their highest potential. 
+
+### 1121
+
+[Yogo Chihori](https://github.com/Kwarpes/L5R/wiki/Yogo-Chihori) is chosen personally as the new Jade Champion by the Empress, directly. Controversy ignites over this decision. Akodo Rei states that while he doesn't agree with this appointment, he trusts that the Empress has made the right decision for the empire. Akodo Yorisa, angered more-so than his father, gathers 60 000 Lion soldiers just outside of Beiden Pass.
+
+Yogo Chihori invites Akodo Yorisa personally to a discussion. Yogo Chihori ends up going to Lion territory instead. After a week of discussion, Akodo Yorisa ends up not declaring war, and backs down the Lion army. 
+
+After the scare of warfare, the now very well trained Jade Magistrates get to work, with Yogo Chihori at the front of her conquest to rid the empire of Maho-Tsukai.
 
 [Back to the Home page](https://github.com/Kwarpes/L5R/wiki)
