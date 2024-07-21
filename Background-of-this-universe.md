@@ -6,7 +6,7 @@
 
 1116 - Hantei Tsuta completes her Gempukka ceremony at the city of Tsuma, achieving Topaz Champion for the year.
 
-1118 - Hantei Tsuta, in a discussion at Winter Court, says that if she didn't have the responsibility of being Heir to the Throne, she would have joined the Crane in an official capacity. Controversy and rumours begin spreading about the Hantei's favouritism towards the Crane. Bayuchi Tomi, Daimyo of the Bayuchi, states she believes the Imperial Families should remain impartial. 
+1118 - Hantei Tsuta, in a discussion at Winter Court, says that if she didn't have the responsibility of being Heir to the Throne, she would have joined the Crane in an official capacity. Controversy and rumours begin spreading about the Hantei's favouritism towards the Crane. Bayuchi Tomi, Daimyo of the Bayuchi, states she believes the Imperial Families should remain impartial. After a heated discussion, Bayuchi Tomi eventually challenged the Princess, who accepted. Bayuchi Tomi was unfortunately killed in the ensuing duel.
 
 1119 - Akodo Rei is pronounced the new Emerald Champion. His son, [Akodo Yorisa](https://github.com/Kwarpes/L5R/wiki/Akodo-Yorisa), follows in his footsteps. Thinking the Crane had stopped attacking for those 4 years, Akodo Yorisa send the majority of the Matsu army held there back home. The Crane take it within 2 weeks. Akodo Yorisa has been frantically trying to take it and keep it help, but it has been going back and forth between the Lion and the Crane again.
 
