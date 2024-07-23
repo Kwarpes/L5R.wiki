@@ -18,6 +18,8 @@ The last decade...
 
 ### 1116
 
+[Hantei Tsuta](https://github.com/Kwarpes/L5R/wiki/Hantei-Tsuta) completes her Gempukku ceremony, and becomes Topaz Champion for the year. Celebrations throughout the empire, with the Princess at the centre of many festivities.
+
 
 
 ### 1117
