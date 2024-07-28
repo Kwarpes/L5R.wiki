@@ -22,7 +22,7 @@ After Toshi Ranbo had been taken, Akodo Rei proposes peace between the Lion and 
 
 [Hantei Tsuta](https://github.com/Kwarpes/L5R/wiki/Hantei-Tsuta) completes her Gempukku ceremony, and becomes Topaz Champion for the year. Celebrations throughout the empire, with the Princess at the centre of many festivities, reluctant as she was to participate in any singular event.
 
-Several attempts are made on the life of Hantei Tsuta, but the plots are discovered mostly by her personal guard, [[Daidoji Tokaji]]. For this, Daidoji Tokaji was asked to become
+Several attempts are made on the life of Hantei Tsuta, but the plots are discovered mostly by her personal guard, [[Daidoji Tokaji]]. 
 
 ### 1117
 
