@@ -2,7 +2,7 @@ The last decade...
 
 ### 1112
 
-[[Akodo Roku]], the Lion Clan Champion, declares war on the Crane in a surprise attack. However, the older and not much wiser for it general is not able to keep Toshi Ronbo for a considerable amount of time.
+[[Akodo Roku]], the Lion Clan Champion, declares war on the Crane in a surprise attack. However, the older and not much wiser for it general is not able to keep Toshi Ronbo for a considerable amount of time. However, he does make progress into other Crane territories, and holds them for several years.
 
 ### 1113
 
@@ -14,7 +14,9 @@ The last decade...
 
 ### 1115
 
-[Akodo Rei](https://github.com/Kwarpes/L5R/wiki/Akodo-Rei) succeeds his father, Akodo Roku, and becomes the Lion Clan Champion. Within the month, he takes Toshi Ranbo from the Crane, and kept it held under Lion rule until he became Emerald Champion in 1119.
+[Akodo Rei](https://github.com/Kwarpes/L5R/wiki/Akodo-Rei) succeeds his father, Akodo Roku, and becomes the Lion Clan Champion. Within 2 weeks, he takes Toshi Ranbo from the Crane, and kept it held under Lion rule until he became Emerald Champion in 1119.
+
+After Toshi Ranbo had been taken, Akodo Rei proposes peace between the Lion and the Crane, and made a negotiation between himself, [[Doji Yoshiko]], and the Empress. It is agreed between the 3 that the old Crane territories are returned to them, and the Empress will not interfere in who owns the city while Akodo Rei is Clan Champion. This is not public knowledge until later.
 
 ### 1116
 
@@ -33,6 +35,8 @@ Several attempts are made on the life of Hantei Tsuta, but the plots are discove
 ### 1119
 
 [Akodo Rei](https://github.com/Kwarpes/L5R/wiki/Akodo-Rei) is pronounced the new Emerald Champion by the Empress. Choosing to give his Lion Clan Champion title to his son, [Akodo Yorisa](https://github.com/Kwarpes/L5R/wiki/Akodo-Yorisa).
+
+News of Akodo Rei, The Empress and Doji Yoshika's meeting in 1115 is made public. Many suspect the Scorpion of causing this to become public so quickly.
 
 Akodo Yorisa, assuming the Crane were scared to take Toshi Ranbo from the Lion, sent the majority of the Matsu army stationed there to other areas throughout Lion territory. In 2 days, Toshi Ranbo falls into Crane hands again, as he realises that Akodo Rei had been fighting them the entire time. Akodo Yorisa is still fighting to secure it for a significant portion of time, having a similar problem to his grand-father, Akodo Roku.
 
