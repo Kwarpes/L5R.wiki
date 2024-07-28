@@ -14,7 +14,7 @@ The last decade...
 
 ### 1115
 
-[Akodo Rei](https://github.com/Kwarpes/L5R/wiki/Akodo-Rei) succeeds his father, [[Akodo Roku]], and becomes the Lion Clan Champion. Within the month, he takes Toshi Ranbo from the Crane, and kept it held under Lion rule until he became Emerald Champion in 1119.
+[Akodo Rei](https://github.com/Kwarpes/L5R/wiki/Akodo-Rei) succeeds his father, Akodo Roku, and becomes the Lion Clan Champion. Within the month, he takes Toshi Ranbo from the Crane, and kept it held under Lion rule until he became Emerald Champion in 1119.
 
 ### 1116
 
