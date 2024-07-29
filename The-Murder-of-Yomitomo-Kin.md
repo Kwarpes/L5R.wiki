@@ -5,4 +5,4 @@ Kin, Suzuki and their 2 friends, Tsuruchi Kaede and Shosuro Shiko, were visiting
 
 On the 15th, the group arrive...
 
-[Back to the Home page](https://github.com/Kwarpes/L5R/wiki)
+[Back to the Events, Plotlines and Missions page](https://github.com/Kwarpes/L5R/wiki/Events,-Plotlines-and-Missions)
