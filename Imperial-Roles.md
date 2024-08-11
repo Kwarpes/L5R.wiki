@@ -1,4 +1,4 @@
-[Hantei Konashi](https://github.com/Kwarpes/L5R/wiki/Hantei-Konashi) - Empress Of Rokugan
+[Hantei Konashi](https://github.com/Kwarpes/L5R/wiki/Hantei-Konashi) - Empress Of Rokugan, Konashi 24th
 
 [Hantei Tsuta](https://github.com/Kwarpes/L5R/wiki/Hantei-Tsuta) - Heir to the Throne
 
