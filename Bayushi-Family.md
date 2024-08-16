@@ -1,4 +1,4 @@
-Bayuchi Ochiyo](https://github.com/Kwarpes/L5R/wiki/Bayuchi-Ochiyo) - Ruby Champion
+[Bayuchi Ochiyo](https://github.com/Kwarpes/L5R/wiki/Bayuchi-Ochiyo) - Ruby Champion
 
 [Bayuchi Goro](https://github.com/Kwarpes/L5R/wiki/Bayuchi-Goro) - Scorpion Clan Champion
 
