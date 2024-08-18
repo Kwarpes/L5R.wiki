@@ -1,6 +1,6 @@
 [Hantei Family](https://github.com/Kwarpes/L5R/wiki/Hantei-Family) - Direct line
 
-[[Maiya Family]]
+[[Miya Family]]
 
 [[Otomo Family]]
 
