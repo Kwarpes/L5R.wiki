@@ -8,6 +8,6 @@
 
 [[Bayuchi Ochiyo]] - Ruby Champion
 
-[[Utaku Zenko]] - (current) Topaz Champion
+[Utaku Zenko](https://github.com/Kwarpes/L5R/wiki/Utaku-Zenko) - (current) Topaz Champion
 
 [Back to the Important Roles page](https://github.com/Kwarpes/L5R/wiki/Important-Roles)
