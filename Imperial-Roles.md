@@ -2,13 +2,13 @@
 
 [Hantei Tsuta](https://github.com/Kwarpes/L5R/wiki/Hantei-Tsuta) - Heir to the Throne
 
-... - Imperial Advisor
+[[Doji Tetsuya]] - Imperial Advisor
 
 [Otomo Tomoyuki](https://github.com/Kwarpes/L5R/wiki/Otomo-Tomoyuki) - Imperial Chancellor
 
 [Miya Kunio](https://github.com/Kwarpes/L5R/wiki/Miya-Kunio) - Imperial Herald
 
-... - Imperial Treasurer
+[[Yasuki Susumu]] - Imperial Treasurer
 
 (empty) - Shogun
 
