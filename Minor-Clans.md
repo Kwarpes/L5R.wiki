@@ -14,8 +14,6 @@
 
 [[Monkey Clan]] - Toku Family and Fuzake Family
 
-[[Oriole Clan]] - Tsi Family
-
 [[Ox Clan]] - Morito Family
 
 [[Snake Clan]]
