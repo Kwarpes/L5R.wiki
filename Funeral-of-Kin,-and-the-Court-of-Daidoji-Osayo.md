@@ -1,6 +1,7 @@
 The Funeral of Yoritomo Kin is larger than expected, with at least a member from all of the 8 Great Clans attendings, as well as some from the Imperial Families. Kin's reputation was apparently well earned. As well as those who attend the funeral, Shusuro Shiko and Matsu Taji are in attendance (and some other lower status samurai).
 
 The 'Important' people who attend [[Daidoji Osayo]]'s court are...
+
 [[Yoritomo Buncho]] - Karo of 
 
 [[Kakita Asuka]] = Karo of [[Daidoji Osayo]]
