@@ -2,8 +2,11 @@ The Funeral of Yoritomo Kin is larger than expected, with at least a member from
 
 The 'Important' people who attend [[Daidoji Osayo]]'s court are...
 [[Yoritomo Buncho]] - Karo of 
+
 [[Kakita Asuka]] = Karo of [[Daidoji Osayo]]
+
 The Party
+
 [[Tsuruchi Kaede]]
 
 GIFTS
