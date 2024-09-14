@@ -10,7 +10,10 @@ The Party
 
 [[Tsuruchi Kaede]]
 
+
+
 GIFTS
+
 Doji Nara receives a small sculpture created by [[Kakita Chiko]], an almost exact replica of Kyuden Kakita.
 Akodo Saito receives an origami Lion, crafted and blessed by [[Kitsu Sotaro]]
 Mirumoto Akari receives a Lotus flower arranged into the Miruomoto Mon, crafted by [[Togashi Kuniyoshi]]
